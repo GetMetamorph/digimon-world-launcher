@@ -10,8 +10,9 @@
   scroll-padding-top: 20px;
 }
 body, h1, h2, h3, p, ol { margin: 0 }
+html[lang="en"] span[lang="fr"], html[lang="fr"] span[lang="en"] { display: none }
 a { color: inherit; text-underline-offset: .21em }
-a:focus-visible, summary:focus-visible { outline: 3px solid #fff; box-shadow: 0 0 0 6px #0061b0; outline-offset: 0 }
+a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid #fff; box-shadow: 0 0 0 6px #0061b0; outline-offset: 0 }
 .skip { position: absolute; top: -100px; background: white; padding: 8px; z-index: 1 }
 .skip:focus { top: 0 }
 .wrap { width: min(1056px, 92%); margin: auto }
@@ -26,6 +27,14 @@ header a { text-decoration: none }
 nav { gap: clamp(14px, 3vw, 40px); font-weight: 600; font-size: .94rem }
 nav a { padding-block: 12px }
 nav a:hover, footer a:hover, .cta p a:hover { color: var(--gold) }
+.languages:not([hidden]) { display: flex; padding: 3px; background: #20385d; border-radius: 6px }
+.languages button {
+  color: #d3e2f5; background: transparent; border: 0; border-radius: 4px;
+  min-width: 40px; min-height: 32px; font: bold .84rem/1 "Segoe UI", system-ui, sans-serif; cursor: pointer;
+}
+.languages button:hover { background: #304e79; color: white }
+.languages button[aria-pressed="true"] { background: var(--gold); color: var(--ink) }
+.languages button:focus-visible { z-index: 1 }
 main.wrap { padding-block: 30px 60px }
 .cover { box-shadow: 0 5px 0 #627396; border: 4px solid var(--ink) }
 h1 img { display: block; width: 100%; height: auto }
@@ -45,6 +54,7 @@ h1 img { display: block; width: 100%; height: auto }
 .needs { margin: 28px 0 0; gap: 16px; font-size: .94rem }
 .needs svg { flex: none; color: var(--sea) }
 .needs strong { margin-right: 10px }
+.disc-id { white-space: nowrap }
 section[id] { margin-top: 46px }
 h2 { gap: 16px; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; letter-spacing: -.04em }
 h2::before { content: ""; height: 18px; width: 9px; background: var(--gold); box-shadow: 4px 4px var(--ink) }
@@ -76,7 +86,7 @@ footer { font-size: .86rem; padding: 14px 0; color: #d8e6fa }
   .wrap { width: min(94%, 560px) }
   main.wrap { padding: 12px 0 40px }
   header .bar, footer .bar { flex-direction: column; padding: 12px 0 4px; gap: 0 }
-  nav { gap: 34px; font-size: .88rem }
+  nav { gap: clamp(12px, 5vw, 32px); font-size: .88rem; padding-block: 4px }
   .download { display: block; padding: 18px 16px 14px }
   .cta { margin-top: 18px }
   .play { font-size: 1rem; padding-inline: 5px; gap: 8px }
