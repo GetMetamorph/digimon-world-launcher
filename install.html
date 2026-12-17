@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080e1b">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title data-fr="Installation · Digimon World - WorldWide">Installation · Digimon World - WorldWide</title>
+  <meta name="description" content="Windows installation guide for Digimon World - WorldWide. Requirements, French PAL disc import and updates." data-fr="Guide d’installation de Digimon World - WorldWide sur Windows. Prérequis, import du disque PAL français et mises à jour.">
+  <link rel="icon" href="egg.ico">
+  <link rel="preload" href="dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="jersey-10.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script defer src="language.js?v=4"></script>
+</head>
+<body>
+  <a class="skip" href="#content"><span lang="en">Skip to content</span><span lang="fr">Aller au contenu</span></a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img alt="" src="egg.ico" width="36" height="36">
+        <span>Digimon World <em>- WorldWide</em></span>
+      </a>
+      <nav id="navigation" aria-label="Main navigation" data-fr="Navigation principale">
+        <a href="index.html"><span lang="en">Home</span><span lang="fr">Accueil</span></a>
+        <a href="changes.html"><span lang="en">What’s new</span><span lang="fr">Nouveautés</span></a>
+        <a href="guide.html"><span lang="en">Game guide</span><span lang="fr">Guide de jeu</span></a>
+        <a href="multiplayer.html"><span lang="en">Multiplayer</span><span lang="fr">Multijoueur</span></a>
+        <a href="install.html" aria-current="page"><span lang="en">Installation</span><span lang="fr">Installation</span></a>
+        <a href="faq.html"><span lang="en">FAQ</span><span lang="fr">FAQ</span></a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language" data-fr="Langue" hidden>
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+          <circle cx="9" cy="9" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M1 9h16M9 1Q2 9 9 17Q16 9 9 1Z" stroke="currentColor" fill="none" stroke-width="1.4"/>
+        </svg>
+        <button type="button" value="en" aria-label="EN · English" lang="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" value="fr" aria-label="FR · Français" lang="fr" aria-pressed="false">FR</button>
+      </div>
+      <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu" hidden>
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="currentColor" aria-hidden="true">
+          <path d="M1 3h20v3H1zm0 7h20v3H1zm0 7h20v3H1z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="content" class="wrap chapter">
+  <header class="spread setup">
+    <div>
+      <h1><span lang="en">Play on Windows</span><span lang="fr">Jouer sur Windows</span></h1>
+      <p lang="en">The ZIP includes the launcher, the game client and the import tools. Installation requires a personal disc image and <b>8 GB of free space</b>.</p>
+      <p lang="fr">Le ZIP comprend le launcher, le client et les outils d’import. L’installation nécessite une image disque personnelle et <b>8 Go d’espace libre</b>.</p>
+      <div class="download">
+  <a class="play" href="https://github.com/GetMetamorph/digimon-world-launcher/releases/latest/download/DigimonWorld.zip">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M10 1h4v10h5v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h5zM2 17h3v3h14v-3h3v6H2z"/>
+    </svg>
+    <span lang="en">Download launcher</span><span lang="fr">Télécharger le launcher</span>
+  </a>
+  <p>
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h7v7H0zM9 0h7v7H9zM0 9h7v7H0zM9 9h7v7H9z"/></svg>
+    <span lang="en">Windows 64-bit · Beta</span><span lang="fr">Windows 64 bits · Bêta</span> · ZIP · <span lang="en">262 MB</span><span lang="fr">262 Mo</span>
+  </p>
+</div>
+    </div>
+    <div class="art console"></div>
+  </header>
+  <section>
+    <h2 class="section-title"><span lang="en">First launch</span><span lang="fr">Premier lancement</span></h2>
+    <ol class="steps">
+      <li>
+        <h3><span lang="en">Check the disc</span><span lang="fr">Vérifier le disque</span></h3>
+        <p lang="en">Only a <code>.bin</code> image of the original <b>Digimon World 1</b> PlayStation disc in <b>French PAL, SLES-03435</b>, is supported. The disc image is not included. English and French are both available after import.</p>
+        <p lang="fr">Seule l’image <code>.bin</code> du disque PlayStation de <b>Digimon World 1</b> en édition <b>PAL française (SLES-03435)</b> est compatible. L’image disque n’est pas fournie. Le jeu est ensuite disponible en français et en anglais.</p>
+      </li>
+      <li>
+        <h3><span lang="en">Extract the full ZIP</span><span lang="fr">Extraire le ZIP en entier</span></h3>
+        <p lang="en">Right-click <code>DigimonWorld.zip</code>, choose <b>Extract All</b> and open <code>Launcher.exe</code> in the new folder. A short, writable path such as <code>C:\Games\DigimonWorld</code> works best.</p>
+        <p lang="fr">Faire un clic droit sur <code>DigimonWorld.zip</code>, choisir <b>Extraire tout</b> et ouvrir <code>Launcher.exe</code> dans le nouveau dossier. Privilégier un chemin court et accessible en écriture, comme <code>C:\Jeux\DigimonWorld</code>.</p>
+      </li>
+      <li>
+        <h3><span lang="en">Import the BIN file</span><span lang="fr">Importer le fichier BIN</span></h3>
+        <p lang="en">Drag the file onto the launcher or select <b>Choose BIN file</b>. The first import takes a few minutes. The launcher detects a BIN in the <code>discs</code> folder automatically.</p>
+        <p lang="fr">Passer le launcher en <b>FR</b> en haut à droite. Glisser le fichier sur la fenêtre ou sélectionner <b>Choisir mon BIN</b>. Le premier import prend quelques minutes. Le launcher détecte automatiquement le BIN dans le dossier <code>discs</code>.</p>
+      </li>
+      <li>
+        <h3><span lang="en">Choose a mode</span><span lang="fr">Choisir un mode</span></h3>
+        <p lang="en">Select <b>Play solo</b> to explore alone or <a href="multiplayer.html">Play online</a> to join friends. Quitting the game returns to the launcher to switch modes.</p>
+        <p lang="fr">Sélectionner <b>Jouer en solo</b> ou <a href="multiplayer.html">Jouer en ligne</a>. Pour changer de mode, quitter le jeu et revenir au launcher.</p>
+      </li>
+    </ol>
+    <p class="note"><span lang="en">The launcher downloads only the files that changed in each update. <a href="faq.html#files">Troubleshoot an import</a></span><span lang="fr">Le launcher récupère uniquement les fichiers modifiés à chaque mise à jour. <a href="faq.html#files">Dépanner un import</a></span></p>
+  </section>
+  <a class="next arrow" href="guide.html"><span lang="en">First day in File City</span><span lang="fr">Premier jour à File City</span></a>
+</main>
+  <footer>
+    <div class="wrap bar">
+      <p><span lang="en">Digimon World - WorldWide is an unofficial fan project.</span><span lang="fr">Digimon World - WorldWide est un projet de fans non officiel.</span></p>
+      <a href="https://github.com/GetMetamorph/digimon-world-launcher/releases/latest"><span lang="en">Latest release</span><span lang="fr">Dernière version</span></a>
+      <a href="https://github.com/GetMetamorph/digimon-world-launcher/releases/latest/download/SHA256SUMS.txt"><span lang="en">Verify the ZIP</span><span lang="fr">Vérifier le ZIP</span> · SHA-256</a>
+    </div>
+  </footer>
+</body>
+</html>

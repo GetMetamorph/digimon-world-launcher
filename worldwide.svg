@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-labelledby="name">
+  <title id="name">Digimon World - WorldWide</title>
+  <defs>
+    <path id="d" fill-rule="evenodd" d="M0 0H55L74 17V78L55 96H0ZM27 22V74H42L47 69V27L42 22Z"/>
+    <path id="i" d="M0 0H30V96H0Z"/>
+    <path id="o" fill-rule="evenodd" d="M16 0H60L76 16V80L60 96H16L0 80V16ZM31 22L27 26V70L31 74H45L49 70V26L45 22Z"/>
+    <g id="digimon">
+      <use href="#d"/>
+      <use href="#i" x="81"/>
+      <path transform="translate(118)" d="M16 0H60L76 16V31H49V26L45 22H31L27 26V70L31 74H49V59H36V40H76V96H16L0 80V16Z"/>
+      <use href="#i" x="201"/>
+      <path transform="translate(238)" d="M0 0H29L46 37L63 0H92V96H66V45L46 83L26 45V96H0Z"/>
+      <use href="#o" x="337"/>
+      <path transform="translate(420)" d="M0 0H26L51 46V0H77V96H52L26 49V96H0Z"/>
+    </g>
+    <g id="world">
+      <path d="M0 0H29L35 53L47 13H68L80 53L86 0H115L96 96H69L57 59L46 96H19Z"/>
+      <use href="#o" x="118"/>
+      <path transform="translate(201)" fill-rule="evenodd" d="M0 0H61L76 15V49L61 62L81 96H49L32 65H27V96H0ZM27 21V45H45L49 41V25L45 21Z"/>
+      <path transform="translate(287)" d="M0 0H28V72H63V96H0Z"/>
+      <use href="#d" x="357"/>
+    </g>
+    <path id="w" d="M0 0H15L20 34L29 5H41L49 34L54 0H69L56 55H42L35 29L27 55H13Z"/>
+    <path id="small-d" fill-rule="evenodd" d="M26 0H40V55H8L0 47V23L8 15H26ZM14 28V42L16 44H26V26H16Z"/>
+    <g id="worldwide" fill-rule="evenodd">
+      <use href="#w"/>
+      <path transform="translate(70)" d="M8 15H32L40 23V47L32 55H8L0 47V23ZM14 28V42L16 44H24L26 42V28L24 26H16Z"/>
+      <path transform="translate(114)" d="M0 15H13V21L20 15H30V28H20L14 34V55H0Z"/>
+      <path d="M148 0H162V55H148Z"/>
+      <use href="#small-d" x="167"/>
+      <use href="#w" x="212"/>
+      <path d="M283 0H297V11H283ZM283 15H297V55H283Z"/>
+      <use href="#small-d" x="302"/>
+      <path transform="translate(346)" d="M8 15H32L40 23V39H14V42L17 45H39V55H8L0 47V23ZM14 31H27V27L25 25H16L14 27Z"/>
+    </g>
+    <clipPath id="disc"><circle r="155"/></clipPath>
+  </defs>
+  <g transform="translate(300 170) rotate(19)">
+    <circle r="164" fill="#04142e" stroke="#03132e" stroke-width="8"/>
+    <g clip-path="url(#disc)" stroke="#55cfff" stroke-width="4" fill="none">
+      <circle r="155" fill="#103877"/>
+      <ellipse rx="112" ry="155"/>
+      <ellipse rx="43" ry="155"/>
+      <path d="M-154 -93Q0 -197 154 -93 M-154 -55Q0 -148 154 -55 M-154 93Q0 197 154 93 M-154 55Q0 148 154 55"/>
+    </g>
+    <circle r="155" fill="none" stroke="#55cfff" stroke-width="5"/>
+  </g>
+  <g transform="translate(119 54) scale(.73 .73)" stroke-linejoin="bevel">
+    <use href="#digimon" stroke="#04142e" stroke-width="27"/>
+    <use href="#digimon" y="6" fill="#4388cb"/>
+    <use href="#digimon" fill="#f3fcff"/>
+  </g>
+  <g transform="translate(71 143) scale(1.065 .945)" stroke-linejoin="bevel">
+    <use href="#world" stroke="#04142e" stroke-width="28" y="6"/>
+    <use href="#world" stroke="#04142e" stroke-width="28"/>
+    <use href="#world" fill="#d55a00" y="6"/>
+    <use href="#world" fill="#ffcd27"/>
+  </g>
+  <g transform="translate(159 251) scale(.73 .78)">
+    <path d="M-69 0H455L438 35L454 70H-69L-52 35Z" fill="#1356bc" stroke="#03132e" stroke-width="13"/>
+    <path d="M-27 24V48M414 24V48" stroke="#62e9ff" stroke-width="13"/>
+    <path d="M-35 36H-19M406 36H422" stroke="#fff" stroke-width="6"/>
+    <use href="#worldwide" fill="#fff" y="8"/>
+  </g>
+</svg>
