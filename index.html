@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101f3e">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fafaf8">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131820">
   <meta name="description" content="Download Digimon World Remade for Windows. Import your French PAL Digimon World 1 disc and play solo or online." data-fr="Retrouve Digimon World Remade sur Windows. Télécharge le launcher, importe ton disque français et joue en solo ou en ligne.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="egg.ico">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <title data-fr="Digimon World Remade · Jouer sur Windows">Digimon World Remade · Play on Windows</title>
   <script defer src="language.js"></script>
 </head>
@@ -18,6 +20,7 @@
     <div class="wrap bar">
       <a class="brand" href="#jeu"><img alt="" src="egg.ico" width="32" height="32">Digimon World <span>Remade</span></a>
       <nav aria-label="On this page" data-fr="Sur cette page">
+        <a href="#fonctionnalites"><span lang="en">Game</span><span lang="fr">Le jeu</span></a>
         <a href="#installation"><span lang="en">Setup</span><span lang="fr">Installation</span></a>
         <a href="#aide"><span lang="en">FAQ</span><span lang="fr">Questions</span></a>
         <div class="languages" role="group" aria-label="Language" data-fr="Langue" hidden>
@@ -32,49 +35,83 @@
       <h1 id="titre"><img src="island.png" alt="Digimon World Remade" width="460" height="160" fetchpriority="high"></h1>
       <div class="download">
         <div>
-          <p class="eyebrow"><span class="dot"></span><span lang="en">BETA · WINDOWS 64-BIT</span><span lang="fr">BÊTA · WINDOWS 64 BITS</span></p>
-          <p class="intro"><span lang="en">Raise your partner, explore the island and bring the city back to life. Play solo or team up with up to three friends online.</span><span lang="fr">Élève ton partenaire, explore l’île et fais revivre la ville. Pars en solo ou retrouve jusqu’à trois amis en ligne.</span></p>
+          <h2><span lang="en">Back to File City</span><span lang="fr">Retour à File City</span></h2>
+          <p class="intro"><span lang="en">Raise your Digimon and explore the island on your own or with friends. Play the beta in English or French.</span><span lang="fr">Élève ton Digimon et explore l’île en solo ou entre amis. La bêta est jouable en français et en anglais.</span></p>
         </div>
         <div class="cta">
           <a class="play" href="https://github.com/GetMetamorph/digimon-world-launcher/releases/latest/download/DigimonWorld.zip">
             <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M10 1h4v10h5v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h5zM2 17h3v3h14v-3h3v6H2z"/></svg>
             <span lang="en">Download launcher</span><span lang="fr">Télécharger le launcher</span>
           </a>
-          <p>ZIP · <span lang="en">262 MB</span><span lang="fr">262 Mo</span> · <span lang="en">Game included</span><span lang="fr">Jeu inclus</span> · <a href="https://github.com/GetMetamorph/digimon-world-launcher/releases/latest"><span lang="en">Latest release</span><span lang="fr">Dernière version</span></a></p>
+          <p><span lang="en">Windows 64-bit</span><span lang="fr">Windows 64 bits</span> · ZIP · <span lang="en">262 MB</span><span lang="fr">262 Mo</span> · <a href="https://github.com/GetMetamorph/digimon-world-launcher/releases/latest"><span lang="en">Latest release</span><span lang="fr">Dernière version</span></a></p>
         </div>
       </div>
     </section>
     <aside class="needs">
       <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 1h8v2h4v2h2v3h1v8h-2v3h-2v2h-3v2H8v-2H5v-2H3v-3H1V8h2V5h2V3h3zM9 9v6h6V9z"/><path fill="#fff" d="M6 6h2v2H6zM4 8h2v4H4zM16 16h2v2h-2zM18 12h2v4h-2z"/></svg>
       <p>
-        <span lang="en"><strong>Requirements</strong> <b>8 GB free</b> and your own <b>Digimon World 1</b> PlayStation disc image (<b>.bin</b>, French PAL, <span class="disc-id">SLES-03435</span>). Disc image not included.</span>
-        <span lang="fr"><strong>Prérequis</strong> <b>8 Go libres</b> et ton image disque PlayStation de <b>Digimon World 1</b> (<b>.bin</b>, PAL français, <span class="disc-id">SLES-03435</span>). Image disque non fournie.</span>
+        <span lang="en">You’ll need <b>8 GB free</b> and your own <b>Digimon World 1</b> PlayStation disc image (<b>.bin</b>, French PAL, <span class="disc-id">SLES-03435</span>). Disc image not included.</span>
+        <span lang="fr">Prévois <b>8 Go libres</b> et ton image disque PlayStation de <b>Digimon World 1</b> (<b>.bin</b>, PAL français, <span class="disc-id">SLES-03435</span>). Image disque non fournie.</span>
       </p>
     </aside>
+    <section id="fonctionnalites" aria-labelledby="features-title">
+      <div class="section-title">
+        <h2 id="features-title"><span lang="en">In the game</span><span lang="fr">En jeu</span></h2>
+        <span class="keys-label"><span lang="en">Default keys</span><span lang="fr">Touches par défaut</span></span>
+      </div>
+      <ul class="features">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#162745" d="M4 3h6v2h4V3h6v2h2v2h2v6h-2v2h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2v-2H0V7h2V5h2z"/>
+            <path fill="#ee475b" d="M4 5h6v2h4V5h6v2h2v6h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2V7h2z"/>
+            <path fill="#ff9b98" d="M4 7h6v2H6v2H4z"/><path fill="#fff" d="M6 7h2v2H6z"/>
+            <path fill="#b92649" d="M18 11h4v2h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2h6v-2h2v-2h2z"/>
+          </svg>
+          <h3><span lang="en">Your partner</span><span lang="fr">Ton partenaire</span></h3>
+          <p><span lang="en">See a piece of meat above the mood gauge? Your Digimon is hungry. Open the menu to feed your partner, offer medicine or get some sleep.</span><span lang="fr">Un bout de viande au-dessus de la jauge d’humeur&nbsp;? Ton Digimon a faim. Ouvre le menu pour le nourrir, le soigner ou le faire dormir.</span></p>
+          <span class="shortcut"><kbd>Tab</kbd> Menu</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#162745" d="M4 4h5v5h6V4h5v3h3v10h-3v3h-5v-5H9v5H4v-3H1V7h3z"/>
+            <path fill="#92d7ff" d="M6 6h2v12H6zM16 6h2v12h-2zM3 9h2v6H3zM19 9h2v6h-2z"/>
+            <path fill="#ffbf3e" d="M9 11h6v2H9z"/><path fill="#387dc5" d="M6 12h2v6H6zM16 12h2v6h-2z"/>
+            <path fill="#fff" d="M6 7h2v2H6zM16 7h2v2h-2z"/>
+          </svg>
+          <h3><span lang="en">Training</span><span lang="fr">Entraînement</span></h3>
+          <p><span lang="en">Try the six stations at the gym. Each session takes an hour in the game. Before a fight, pick up to three moves your Digimon has learned.</span><span lang="fr">Essaie les six ateliers du gymnase. Chaque séance prend une heure en jeu. Avant de partir au combat, choisis jusqu’à trois techniques apprises par ton Digimon.</span></p>
+          <span class="shortcut"><kbd>E</kbd> <span lang="en">Interact</span><span lang="fr">Interagir</span></span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#162745" d="M2 3h20v2h2v12h-2v2H10v2H8v2H4v-4H2v-2H0V5h2z"/>
+            <path fill="#57dcb4" d="M2 5h20v12H8v2H6v-2H2z"/>
+            <path fill="#c6ffdc" d="M2 5h20v2H2z"/><path fill="#258990" d="M2 15h20v2H2z"/>
+            <path fill="#162745" d="M5 10h3v3H5zM11 10h3v3h-3zM17 10h3v3h-3z"/>
+          </svg>
+          <h3><span lang="en">Online play</span><span lang="fr">Multijoueur</span></h3>
+          <p><span lang="en">Meet up in the public lobby for 50 players or share a room code with three friends. Explore together and take on battles and quests on your own.</span><span lang="fr">Rejoins le salon public de 50 joueurs ou invite trois amis dans une salle privée. Vous explorez l’île ensemble. Chacun mène ses combats et ses quêtes.</span></p>
+          <span class="shortcut"><kbd><span lang="en">Enter</span><span lang="fr">Entrée</span></kbd> Chat</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#162745" d="M2 1h17v2h2v2h2v18H1V1z"/>
+            <path fill="#6383ec" d="M3 3h15v2h2v2h1v14H3z"/><path fill="#344897" d="M3 17h18v4H3z"/>
+            <path fill="#fff8d8" d="M6 3h11v7H6zM6 14h12v7H6z"/><path fill="#162745" d="M12 3h3v5h-3z"/>
+            <path fill="#92acd2" d="M8 16h8v1H8zM8 19h8v1H8z"/>
+          </svg>
+          <h3><span lang="en">Saves</span><span lang="fr">Sauvegardes</span></h3>
+          <p><span lang="en">Save while exploring in solo mode. Online, the server saves automatically. You can copy that progress to a separate solo game from <b>My account</b>.</span><span lang="fr">En solo, sauvegarde pendant l’exploration. En ligne, le serveur s’en charge. Depuis <b>Mon compte</b>, tu peux copier ta progression en ligne pour continuer en solo.</span></p>
+          <span class="shortcut"><kbd>F5</kbd> <span lang="en">Solo save</span><span lang="fr">Sauver en solo</span></span>
+        </li>
+      </ul>
+    </section>
     <section id="installation">
-      <h2><span lang="en">Getting started</span><span lang="fr">Premiers pas</span></h2>
+      <h2><span lang="en">First launch</span><span lang="fr">Premier lancement</span></h2>
       <ol class="guide">
-        <li>
-          <svg viewBox="0 0 32 28" aria-hidden="true"><path fill="#142849" d="M0 2h13v2h3v2h14v4h2v14h-2v2H0z"/><path fill="#f3a229" d="M2 4h10v2h2v2h14v2H4v2H2z"/><path fill="#ffda54" d="M4 12h26v12H4z"/><path fill="#fff2b0" d="M4 12h26v2H4z"/><path fill="#f4a037" d="M6 21h22v3H6z"/></svg>
-          <h3><span lang="en">Extract the ZIP</span><span lang="fr">Extrais le ZIP</span></h3>
-          <p><span lang="en">Right-click <code>DigimonWorld.zip</code> and choose <b>Extract All</b>. Open the extracted folder and run <code>Launcher.exe</code>.</span><span lang="fr">Fais un clic droit sur <code>DigimonWorld.zip</code>, puis choisis <b>Extraire tout</b>. Ouvre le dossier et lance <code>Launcher.exe</code>.</span></p>
-        </li>
-        <li>
-          <svg viewBox="0 0 32 28" aria-hidden="true"><path fill="#142849" d="M8 0h16v2h4v2h2v4h2v12h-2v4h-2v2h-4v2H8v-2H4v-2H2v-4H0V8h2V4h2V2h4z"/><path fill="#95def5" d="M9 2h14v2h4v2h1v3h2v10h-2v3h-2v2h-3v2H9v-2H6v-2H4v-3H2V9h2V6h2V4h3z"/><path fill="#fff" d="M8 5h4v4H8v4H4V9h4zM22 18h4v4h-4z"/><path fill="#294981" fill-rule="evenodd" d="M11 9h10v10H11zM14 12v4h4v-4z"/></svg>
-          <h3><span lang="en">Import your disc</span><span lang="fr">Importe ton disque</span></h3>
-          <p>
-            <span lang="en">Drag your <b>Digimon World 1</b> <code>.bin</code> onto the launcher or click <b>Choose BIN file</b>. Only the French PAL edition (<span class="disc-id">SLES-03435</span>) is supported.</span>
-            <span lang="fr">Choisis <b>FR</b> dans le launcher. Glisse ton <code>.bin</code> de <b>Digimon World 1</b> sur la fenêtre ou clique sur <b>Choisir mon BIN</b>. Seule l’édition PAL française (<span class="disc-id">SLES-03435</span>) est compatible.</span>
-          </p>
-        </li>
-        <li>
-          <img alt="" src="egg.ico" width="38" height="38">
-          <h3><span lang="en">Choose how to play</span><span lang="fr">Choisis ta partie</span></h3>
-          <p>
-            <span lang="en"><b>Play solo</b> saves your game on this PC. <b>Play online</b> uses a separate save on the server. The launcher checks for updates on startup.</span>
-            <span lang="fr"><b>Jouer en solo</b> conserve ta partie sur ton PC. <b>Jouer en ligne</b> utilise une sauvegarde séparée sur le serveur. Le launcher vérifie les mises à jour au démarrage.</span>
-          </p>
-        </li>
+        <li><span lang="en">Right-click <code>DigimonWorld.zip</code>, choose <b>Extract All</b>, then run <code>Launcher.exe</code> from the new folder.</span><span lang="fr">Fais un clic droit sur <code>DigimonWorld.zip</code>, choisis <b>Extraire tout</b> et ouvre <code>Launcher.exe</code> dans le nouveau dossier.</span></li>
+        <li><span lang="en">Drag your <code>.bin</code> file onto the launcher or select <b>Choose BIN file</b>. The first import takes a few minutes.</span><span lang="fr">Passe le launcher en <b>FR</b>. Glisse ton <code>.bin</code> sur la fenêtre ou clique sur <b>Choisir mon BIN</b>. Le premier import prend quelques minutes.</span></li>
+        <li><span lang="en">Select <b>Play solo</b> or <b>Play online</b>. Each mode has its own save.</span><span lang="fr">Choisis <b>Jouer en solo</b> ou <b>Jouer en ligne</b>. Chaque mode a sa propre sauvegarde.</span></li>
       </ol>
     </section>
     <section id="aide">
@@ -82,23 +119,23 @@
       <details>
         <summary><span lang="en">Do I need to keep my BIN file?</span><span lang="fr">Dois-je garder le fichier BIN&nbsp;?</span></summary>
         <p>
-          <span lang="en">Yes. Keep it for repairs. Put it in the <code>discs</code> folder for automatic detection. It stays on your PC. Renaming an <code>.iso</code> file to <code>.bin</code> does not convert it.</span>
-          <span lang="fr">Oui, garde-le pour les réparations. Place-le dans le dossier <code>discs</code> pour qu’il soit détecté automatiquement. Il reste sur ton PC. Renommer un fichier <code>.iso</code> en <code>.bin</code> ne le convertit pas.</span>
+          <span lang="en">Keep it for repairs. The launcher can find it automatically in the <code>discs</code> folder. Only the French PAL edition of Digimon World 1 (SLES-03435) works.</span>
+          <span lang="fr">Oui, pour les réparations. Le launcher le détecte automatiquement dans le dossier <code>discs</code>. Seule l’édition PAL française de Digimon World 1 (SLES-03435) fonctionne.</span>
         </p>
       </details>
       <details>
         <summary><span lang="en">Do I need to download the whole game for each update?</span><span lang="fr">Dois-je télécharger le jeu à chaque mise à jour&nbsp;?</span></summary>
-        <p><span lang="en">Open <code>Launcher.exe</code> to download only the files that changed. The launcher reuses your imported game data as long as the format is compatible. If the format changes, it reads your disc again.</span><span lang="fr">Ouvre simplement <code>Launcher.exe</code>. Il récupère les fichiers modifiés. Le jeu réutilise les données déjà prêtes tant que leur format reste compatible. Si le format change, le launcher relit ton disque.</span></p>
+        <p><span lang="en">Open <code>Launcher.exe</code>. It downloads just the files that changed. If the import format changes, you’ll need your BIN again.</span><span lang="fr">Ouvre <code>Launcher.exe</code>. Il télécharge uniquement les fichiers modifiés. Si le format d’import change, il te faudra à nouveau ton BIN.</span></p>
       </details>
       <details>
         <summary><span lang="en">How do I play with friends?</span><span lang="fr">Comment jouer avec mes amis&nbsp;?</span></summary>
-        <p><span lang="en">Choose <b>Play online</b> and sign in or use a local profile. Create a private room and share its code. Up to four tamers can explore together. Each player keeps their own progress.</span><span lang="fr">Choisis <b>Jouer en ligne</b>, connecte ton compte ou utilise ton profil local. Crée une salle privée et partage son code. Jusqu’à quatre dresseurs peuvent explorer ensemble. Chacun garde sa progression.</span></p>
+        <p><span lang="en">Choose <b>Play online</b> and sign in or use a local profile. In the game, open <b>Multi</b> from the menu, create a private room and share its six-character code.</span><span lang="fr">Choisis <b>Jouer en ligne</b> et connecte-toi ou utilise un profil local. En jeu, ouvre <b>Multi</b> dans le menu, crée une salle privée et partage son code à six caractères.</span></p>
       </details>
       <details>
         <summary><span lang="en">How do I recover my save on another PC?</span><span lang="fr">Comment retrouver ma sauvegarde sur un autre PC&nbsp;?</span></summary>
         <p>
-          <span lang="en">Open <b>My account</b> on your original PC and select the save to keep when you register. Once it syncs, sign in on the new PC and choose <b>Continue</b>. For solo play or a profile without an account, keep a private copy of <code>%APPDATA%\DigimonWorldRemadeGodotSpike</code>. Your nickname alone cannot restore a save.</span>
-          <span lang="fr">Ouvre <b>Mon compte</b> sur ton PC d’origine. À l’inscription, choisis la partie à conserver. Une fois la sauvegarde synchronisée, connecte-toi sur le nouveau PC et choisis <b>Continuer</b>. Pour le solo ou un profil sans compte, garde une copie privée du dossier <code>%APPDATA%\DigimonWorldRemadeGodotSpike</code>. Ton pseudo seul ne suffit pas.</span>
+          <span lang="en">Open <b>My account</b> on your original PC and select the save to keep when you register. Once it syncs, sign in on the new PC to resume your game. For solo play or a profile without an account, keep a private copy of <code>%APPDATA%\DigimonWorldRemadeGodotSpike</code>. Your nickname alone cannot restore a save.</span>
+          <span lang="fr">Ouvre <b>Mon compte</b> sur ton PC d’origine. À l’inscription, choisis la partie à conserver. Une fois la sauvegarde synchronisée, connecte-toi sur le nouveau PC pour reprendre ta partie. Pour le solo ou un profil sans compte, garde une copie privée du dossier <code>%APPDATA%\DigimonWorldRemadeGodotSpike</code>. Ton pseudo seul ne suffit pas.</span>
         </p>
       </details>
       <details>
