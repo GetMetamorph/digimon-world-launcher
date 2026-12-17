@@ -149,6 +149,11 @@ footer a { color: var(--text); white-space: nowrap }
 .stories-grid a:hover .art { outline: 2px solid var(--yellow); outline-offset: 3px }
 
 /* Guides */
+.notes-link { display: inline-block; margin-top: 12px; color: var(--yellow); font-weight: 700; text-decoration: underline; text-underline-offset: 4px }
+.patch-notes { margin-bottom: 48px; scroll-margin-top: 30px }
+.patch-notes ul { max-width: 80ch; padding-left: 1.4em; line-height: 1.6 }
+.patch-notes li + li { margin-top: 10px }
+.patch-notes li::marker { color: var(--yellow) }
 .chapter { padding-block: clamp(42px, 5vw, 72px) 72px }
 .chapter h1 { font-size: clamp(3.2rem, 5.2vw, 5.2rem); line-height: .93; letter-spacing: -.012em }
 .chapter h2 { font-size: clamp(2.2rem, 3.2vw, 3rem) }
