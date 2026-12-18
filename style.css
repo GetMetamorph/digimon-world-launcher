@@ -151,6 +151,7 @@ footer a { color: var(--text); white-space: nowrap }
 /* Guides */
 .notes-link { display: inline-block; margin-top: 12px; color: var(--yellow); font-weight: 700; text-decoration: underline; text-underline-offset: 4px }
 .patch-notes { margin-bottom: 48px; scroll-margin-top: 30px }
+.patch-notes h3 { margin-block: 28px 12px; color: var(--yellow) }
 .patch-notes ul { max-width: 80ch; padding-left: 1.4em; line-height: 1.6 }
 .patch-notes li + li { margin-top: 10px }
 .patch-notes li::marker { color: var(--yellow) }
