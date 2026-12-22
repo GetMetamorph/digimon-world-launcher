@@ -151,8 +151,10 @@ footer a { color: var(--text); white-space: nowrap }
 /* Guides */
 .notes-link { display: inline-block; margin-top: 12px; color: var(--yellow); font-weight: 700; text-decoration: underline; text-underline-offset: 4px }
 .patch-notes { margin-bottom: 48px; scroll-margin-top: 30px }
-.patch-notes h3 { margin-block: 28px 12px; color: var(--yellow) }
-.patch-notes ul { max-width: 80ch; padding-left: 1.4em; line-height: 1.6 }
+.patch-notes summary { gap: 12px; padding-block: 14px }
+.patch-notes summary span { white-space: nowrap; font-variant-numeric: tabular-nums }
+.patch-notes time { margin-left: auto; color: var(--text); font-size: .92rem; font-weight: 500; text-align: right }
+.patch-notes ul { max-width: 80ch; padding: 0 0 22px 1.4em; line-height: 1.6 }
 .patch-notes li + li { margin-top: 10px }
 .patch-notes li::marker { color: var(--yellow) }
 .chapter { padding-block: clamp(42px, 5vw, 72px) 72px }
