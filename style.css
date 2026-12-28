@@ -93,20 +93,22 @@ footer a { color: var(--text); white-space: nowrap }
   margin-block: 18px 26px; max-width: 440px; font-size: clamp(1.05rem, 1.38vw, 1.24rem);
   font-weight: 550; line-height: 1.45; color: white; text-wrap: balance;
 }
-.download { width: fit-content; max-width: 100%; text-align: center }
+.download { display: grid; grid-template-columns: 4fr 5fr; gap: 12px; width: min(100%, 455px); text-align: center }
 .play {
-  display: inline-flex; gap: 14px; align-items: center; justify-content: center;
-  width: 100%; min-height: 62px; padding: 14px 34px 18px;
+  display: flex; gap: 10px; align-items: center; justify-content: center;
+  width: 100%; min-height: 68px; padding: 10px 8px 14px;
   background: var(--yellow); color: #111b35;
-  font-size: 1.18rem; font-weight: 850; line-height: 1.2; text-shadow: none; letter-spacing: -.02em;
+  font-size: 1.12rem; font-weight: 850; line-height: 1.2; text-shadow: none; letter-spacing: -.02em;
   box-shadow: inset 0 3px #ffe685, inset 0 -5px #d6881c;
   clip-path: polygon(0 6px,6px 6px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 6px) calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 6px),0 calc(100% - 6px));
 }
+.play small { display: block; font-size: .82rem; font-weight: 650; letter-spacing: normal }
+.play.linux { background: var(--blue); box-shadow: inset 0 3px #bbecff, inset 0 -5px #3885d4 }
 .play:hover, .play:focus-visible { background: #ffe180; box-shadow: inset 0 3px #fff3bb, inset 0 -5px #ee9f30 }
+.play.linux:hover, .play.linux:focus-visible { background: #abdeff; box-shadow: inset 0 3px #def7ff, inset 0 -5px #529cf6 }
 .play:focus-visible { clip-path: none }
 .play:active { transform: translateY(3px) }
 .download p { font-size: .88rem; color: #dce6fa; margin-top: 11px; font-weight: 550 }
-.download p svg { display: inline-block; vertical-align: -.1em; margin-right: 4px }
 .requirements { background: var(--panel); border-block: 1px solid #2a4163 }
 .requirements .wrap { display: flex; gap: 16px; align-items: center; justify-content: center; padding-block: 20px }
 .requirements svg, .arrow::after, .section-title::before { flex: none }
@@ -166,6 +168,7 @@ footer a { color: var(--text); white-space: nowrap }
 }
 .spread p:not(.download p) { font-size: clamp(1.05rem, 1.5vw, 1.23rem); line-height: 1.55; margin-top: 20px; max-width: 46ch }
 .setup .download { margin-top: 24px }
+.install-guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 370px), 1fr)); gap: clamp(36px, 5vw, 72px) }
 .chapter a:not(.play) { color: var(--blue); font-weight: 680 }
 .chapter a:not(.play):hover { color: var(--yellow) }
 .chapter .next { margin-top: 32px; font-size: 1.1rem }
@@ -251,7 +254,7 @@ details p { padding-bottom: 20px; max-width: 76ch }
   .menu[aria-expanded=true] { color: var(--yellow) }
   .cover { min-height: 485px; background-position: center, center, 76% 55% }
   .hero-copy h1 { width: min(94%, 330px) }
-  .play { padding-inline: 25px; font-size: 1.08rem; min-height: 56px }
+  .play { font-size: 1rem; min-height: 62px }
   .requirements p { max-width: 62% }
   .stories-grid h3 { font-size: 1.11rem }
   .stories-grid p { font-size: .94rem }
@@ -316,7 +319,6 @@ details p { padding-bottom: 20px; max-width: 76ch }
   .brand { font-size: 1.38rem; line-height: .8 }
   .brand em { display: block; font-size: 1.15rem; letter-spacing: .03em }
   .menu:not([hidden]) { width: 36px }
-  .play { padding-inline: 20px; font-size: 1.04rem; gap: 10px }
   .hero-copy > p { font-size: 1rem }
   .download p { font-size: .81rem }
   .tip, .steps li { padding-left: 0 }
@@ -330,7 +332,13 @@ details p { padding-bottom: 20px; max-width: 76ch }
   .brand em { font-size: 1rem }
   .brand img { width: 26px; height: 26px }
   .masthead nav a { font-size: .92rem }
-  .play { font-size: 1rem; padding-inline: 14px }
+  .play { padding-inline: 5px; font-size: .94rem }
+  .download p { font-size: .75rem }
   .requirements svg { display: none }
   .requirements a { width: 100% }
+}
+@media (max-width: 430px), (min-width: 761px) and (max-width: 1000px) {
+  .download { gap: 8px }
+  .play svg { display: none }
+  .play small { font-size: .76rem }
 }

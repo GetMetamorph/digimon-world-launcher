@@ -8,11 +8,11 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title data-fr="Installation · Digimon World - WorldWide">Installation · Digimon World - WorldWide</title>
-  <meta name="description" content="Windows installation guide for Digimon World - WorldWide. Requirements, French PAL disc import and updates." data-fr="Guide d’installation de Digimon World - WorldWide sur Windows. Prérequis, import du disque PAL français et mises à jour.">
+  <meta name="description" content="Install Digimon World - WorldWide on Windows, Linux or Steam Deck with a French PAL or US disc." data-fr="Installer Digimon World - WorldWide sur Windows, Linux ou Steam Deck à partir du disque PAL français ou américain.">
   <link rel="icon" href="egg.ico">
   <link rel="preload" href="dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="jersey-10.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
   <script defer src="language.js?v=4"></script>
 </head>
 <body>
@@ -50,50 +50,77 @@
   <main id="content" class="wrap chapter">
   <header class="spread setup">
     <div>
-      <h1><span lang="en">Play on Windows</span><span lang="fr">Jouer sur Windows</span></h1>
-      <p lang="en">The ZIP includes the launcher, the game client and the import tools. Installation requires a personal disc image and <b>8 GB of free space</b>.</p>
-      <p lang="fr">Le ZIP comprend le launcher, le client et les outils d’import. L’installation nécessite une image disque personnelle et <b>8 Go d’espace libre</b>.</p>
+      <h1>Installation</h1>
+      <p lang="en">Each ZIP includes the launcher, game client and import tools for <b>x86-64</b>. Allow <b>8 GB of free space</b> and a few minutes for the first import.</p>
+      <p lang="fr">Chaque ZIP comprend le launcher, le client et les outils d’import pour <b>x86-64</b>. Prévoir <b>8 Go d’espace libre</b> et quelques minutes pour le premier import.</p>
+      <p lang="en">Use one personal <code>.bin</code> image of <b>Digimon World 1</b> for PlayStation. <b>French PAL (SLES-03435)</b> includes English and French dialogue. <b>USA (SLUS-01032)</b> includes English dialogue only.</p>
+      <p lang="fr">Utiliser une image <code>.bin</code> personnelle de <b>Digimon World 1</b> sur PlayStation. L’édition <b>PAL française (SLES-03435)</b> contient les dialogues français et anglais. L’édition <b>USA (SLUS-01032)</b> contient les dialogues anglais uniquement.</p>
       <div class="download">
-  <a class="play" href="https://github.com/GetMetamorph/digimon-world-launcher/releases/latest/download/DigimonWorld.zip">
-    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
-      <path d="M10 1h4v10h5v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h5zM2 17h3v3h14v-3h3v6H2z"/>
-    </svg>
-    <span lang="en">Download launcher</span><span lang="fr">Télécharger le launcher</span>
-  </a>
-  <p>
-    <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h7v7H0zM9 0h7v7H9zM0 9h7v7H0zM9 9h7v7H9z"/></svg>
-    <span lang="en">Windows 64-bit</span><span lang="fr">Windows 64 bits</span> · Alpha · ZIP · <span lang="en">213 MB</span><span lang="fr">213 Mo</span>
-  </p>
+  <div>
+    <a class="play" href="https://github.com/GetMetamorph/digimon-world-launcher/releases/latest/download/DigimonWorld.zip">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+        <path d="M10 1h4v10h5v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h5zM2 17h3v3h14v-3h3v6H2z"/>
+      </svg>
+      <span><small lang="en">Download for</small><small lang="fr">Télécharger pour</small> Windows</span>
+    </a>
+    <p>Alpha · ZIP · <span lang="en">213 MB</span><span lang="fr">213 Mo</span></p>
+  </div>
+  <div>
+    <a class="play linux" href="https://github.com/GetMetamorph/digimon-world-launcher/releases/latest/download/DigimonWorld-Linux.zip">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+        <path d="M10 1h4v10h5v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h5zM2 17h3v3h14v-3h3v6H2z"/>
+      </svg>
+      <span><small lang="en">Download for</small><small lang="fr">Télécharger pour</small> Linux / Steam Deck</span>
+    </a>
+    <p>Alpha · ZIP · <span lang="en">150 MB</span><span lang="fr">150 Mo</span></p>
+  </div>
 </div>
     </div>
     <div class="art console"></div>
   </header>
-  <section>
-    <h2 class="section-title"><span lang="en">First launch</span><span lang="fr">Premier lancement</span></h2>
-    <ol class="steps">
-      <li>
-        <h3><span lang="en">Check the disc</span><span lang="fr">Vérifier le disque</span></h3>
-        <p lang="en">Only a <code>.bin</code> image of the original <b>Digimon World 1</b> PlayStation disc in <b>French PAL, SLES-03435</b>, is supported. The disc image is not included. English and French are both available after import.</p>
-        <p lang="fr">Seule l’image <code>.bin</code> du disque PlayStation de <b>Digimon World 1</b> en édition <b>PAL française (SLES-03435)</b> est compatible. L’image disque n’est pas fournie. Le jeu est ensuite disponible en français et en anglais.</p>
-      </li>
-      <li>
-        <h3><span lang="en">Extract the full ZIP</span><span lang="fr">Extraire le ZIP en entier</span></h3>
-        <p lang="en">Right-click <code>DigimonWorld.zip</code>, choose <b>Extract All</b> and open <code>Launcher.exe</code> in the new folder. A short, writable path such as <code>C:\Games\DigimonWorld</code> works best.</p>
-        <p lang="fr">Faire un clic droit sur <code>DigimonWorld.zip</code>, choisir <b>Extraire tout</b> et ouvrir <code>Launcher.exe</code> dans le nouveau dossier. Privilégier un chemin court et accessible en écriture, comme <code>C:\Jeux\DigimonWorld</code>.</p>
-      </li>
-      <li>
-        <h3><span lang="en">Import the BIN file</span><span lang="fr">Importer le fichier BIN</span></h3>
-        <p lang="en">Drag the file onto the launcher or select <b>Choose BIN file</b>. The first import takes a few minutes. The launcher detects a BIN in the <code>discs</code> folder automatically.</p>
-        <p lang="fr">Passer le launcher en <b>FR</b> en haut à droite. Glisser le fichier sur la fenêtre ou sélectionner <b>Choisir mon BIN</b>. Le premier import prend quelques minutes. Le launcher détecte automatiquement le BIN dans le dossier <code>discs</code>.</p>
-      </li>
-      <li>
-        <h3><span lang="en">Choose a mode</span><span lang="fr">Choisir un mode</span></h3>
-        <p lang="en">Select <b>Play solo</b> to explore alone or <a href="multiplayer.html">Play online</a> to join friends. Quitting the game returns to the launcher to switch modes.</p>
-        <p lang="fr">Sélectionner <b>Jouer en solo</b> ou <a href="multiplayer.html">Jouer en ligne</a>. Pour changer de mode, quitter le jeu et revenir au launcher.</p>
-      </li>
-    </ol>
-    <p class="note"><span lang="en">The launcher downloads only the files that changed in each update. <a href="faq.html#files">Troubleshoot an import</a></span><span lang="fr">Le launcher récupère uniquement les fichiers modifiés à chaque mise à jour. <a href="faq.html#files">Dépanner un import</a></span></p>
-  </section>
+  <div class="install-guides">
+    <section id="windows">
+      <h2 class="section-title">Windows</h2>
+      <ol class="steps">
+        <li>
+          <h3><span lang="en">Extract the full ZIP</span><span lang="fr">Extraire le ZIP en entier</span></h3>
+          <p lang="en">Right-click <code>DigimonWorld.zip</code>, choose <b>Extract All</b> and open <code>Launcher.exe</code> in the new folder. A short, writable path such as <code>C:\Games\DigimonWorld</code> works best.</p>
+          <p lang="fr">Faire un clic droit sur <code>DigimonWorld.zip</code>, choisir <b>Extraire tout</b> et ouvrir <code>Launcher.exe</code> dans le nouveau dossier. Privilégier un chemin court et accessible en écriture, comme <code>C:\Jeux\DigimonWorld</code>.</p>
+        </li>
+        <li>
+          <h3><span lang="en">Import the BIN file</span><span lang="fr">Importer le fichier BIN</span></h3>
+          <p lang="en">Drag the file onto the launcher or select <b>Choose BIN file</b>. The launcher detects a BIN in the <code>discs</code> folder automatically.</p>
+          <p lang="fr">Passer le launcher en <b>FR</b> en haut à droite. Glisser le fichier sur la fenêtre ou sélectionner <b>Choisir mon BIN</b>. Le launcher détecte automatiquement le BIN dans le dossier <code>discs</code>.</p>
+        </li>
+        <li>
+          <h3><span lang="en">Choose a mode</span><span lang="fr">Choisir un mode</span></h3>
+          <p lang="en">Select <b>Play solo</b> to explore alone or <a href="multiplayer.html">Play online</a> to join friends. Quitting the game returns to the launcher to switch modes.</p>
+          <p lang="fr">Sélectionner <b>Jouer en solo</b> ou <a href="multiplayer.html">Jouer en ligne</a>. Pour changer de mode, quitter le jeu et revenir au launcher.</p>
+        </li>
+      </ol>
+    </section>
+    <section id="linux">
+      <h2 class="section-title">Linux / Steam Deck</h2>
+      <ol class="steps">
+        <li>
+          <h3><span lang="en">Extract the Linux ZIP</span><span lang="fr">Extraire le ZIP Linux</span></h3>
+          <p lang="en">Linux requires <b>glibc 2.35 or later</b>. On Steam Deck, switch to <b>Desktop Mode</b> first. Extract all of <code>DigimonWorld-Linux.zip</code> into your home folder. In <code>DigimonWorld</code>, open the properties of <code>Launcher</code> and allow execution if needed.</p>
+          <p lang="fr">Sous Linux, <b>glibc 2.35 ou ultérieure</b> est nécessaire. Sur Steam Deck, passer d’abord en <b>mode Bureau</b>. Extraire tout le contenu de <code>DigimonWorld-Linux.zip</code> dans le dossier personnel. Dans <code>DigimonWorld</code>, ouvrir les propriétés de <code>Launcher</code> et autoriser son exécution si nécessaire.</p>
+        </li>
+        <li>
+          <h3><span lang="en">Import the BIN file</span><span lang="fr">Importer le fichier BIN</span></h3>
+          <p lang="en">Place a single BIN file in <code>DigimonWorld/discs</code> and run <code>Launcher</code>. Once the import is complete, choose solo or online play. The launcher uses Zenity or KDialog. If neither is installed, run <code>./Launcher</code> in a terminal.</p>
+          <p lang="fr">Placer un seul fichier BIN dans <code>DigimonWorld/discs</code> et ouvrir <code>Launcher</code>. Après l’import, choisir le mode solo ou en ligne. Le launcher utilise Zenity ou KDialog. Si les deux sont absents, lancer <code>./Launcher</code> dans un terminal.</p>
+        </li>
+        <li id="steam-deck">
+          <h3><span lang="en">Play from Steam</span><span lang="fr">Jouer depuis Steam</span></h3>
+          <p lang="en">Add <code>Launcher</code> to Steam as a <b>non-Steam game</b>. Leave Proton off and select the <a href="guide.html#controls">Gamepad layout</a> in Steam Input. To start directly, set the launch options to <code>--solo</code> or <code>--online</code>. On Steam Deck, return to Gaming Mode and open the game from the library.</p>
+          <p lang="fr">Ajouter <code>Launcher</code> à la bibliothèque Steam comme <b>jeu non-Steam</b>. Laisser Proton désactivé et choisir le <a href="guide.html#controls">profil Manette</a> dans Steam Input. Pour démarrer directement, indiquer <code>--solo</code> ou <code>--online</code> dans les options de lancement. Sur Steam Deck, revenir en mode Jeu et lancer le jeu depuis la bibliothèque.</p>
+        </li>
+      </ol>
+    </section>
+  </div>
+  <p class="note"><span lang="en">The launcher downloads only the files that changed in each update. <a href="faq.html#files">Troubleshoot an import</a></span><span lang="fr">Le launcher récupère uniquement les fichiers modifiés à chaque mise à jour. <a href="faq.html#files">Dépanner un import</a></span></p>
   <a class="next arrow" href="guide.html"><span lang="en">First day in File City</span><span lang="fr">Premier jour à File City</span></a>
 </main>
   <footer>
