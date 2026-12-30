@@ -2,6 +2,7 @@
 
 const controls = document.querySelector('.languages');
 const buttons = controls.querySelectorAll('button');
+const languages = new Set(Array.from(buttons, button => button.value));
 const preference = 'digimon-world-worldwide.language';
 const menu = document.querySelector('.menu');
 const navigation = document.querySelector('nav');
@@ -19,7 +20,7 @@ const metadata = [...document.querySelectorAll('[data-fr]')].map(element => {
 function selectLanguage(language) {
   document.documentElement.lang = language;
   for (const { element, attribute, english } of metadata) {
-    const value = language === 'fr' ? element.dataset.fr : english;
+    const value = language === 'en' ? english : element.dataset[language];
     if (attribute) element.setAttribute(attribute, value);
     else element.textContent = value;
   }
@@ -38,15 +39,23 @@ function languageLinks(language) {
   }
 }
 
-let initial = new URLSearchParams(location.search).get('lang') === 'fr' ? 'fr' : 'en';
+const requested = new URLSearchParams(location.search).get('lang');
+let initial = languages.has(requested) ? requested : 'en';
 try {
-  if (localStorage.getItem(preference) === 'fr') initial = 'fr';
+  const saved = localStorage.getItem(preference);
+  if (languages.has(requested)) localStorage.setItem(preference, requested);
+  else if (languages.has(saved)) initial = saved;
 } catch { languageLinks(initial); }
 selectLanguage(initial);
 controls.hidden = false;
 for (const button of buttons) {
   button.addEventListener('click', () => {
     selectLanguage(button.value);
+    if (requested !== null) {
+      const current = new URL(location.href);
+      current.searchParams.set('lang', button.value);
+      history.replaceState(null, '', current);
+    }
     try { localStorage.setItem(preference, button.value); }
     catch { languageLinks(button.value); }
   });

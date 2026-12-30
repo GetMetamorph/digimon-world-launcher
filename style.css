@@ -30,7 +30,12 @@ body, h1, h2, h3, p, ul, ol, figure, dl, dd { margin: 0 }
 body { display: flex; flex-direction: column; min-height: 100vh }
 main { flex: 1 }
 img, svg { display: block; max-width: 100% }
-[hidden], html[lang="en"] [lang="fr"]:not(button), html[lang="fr"] [lang="en"]:not(button) { display: none }
+[hidden],
+html[lang="en"] body [lang]:not([lang="en"], button),
+html[lang="fr"] body [lang]:not([lang="fr"], button),
+html[lang="de"] body [lang]:not([lang="de"], button),
+html[lang="it"] body [lang]:not([lang="it"], button),
+html[lang="es"] body [lang]:not([lang="es"], button) { display: none }
 a { color: inherit; text-underline-offset: .22em }
 a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px }
 button { color: inherit; background: none; border: 0; font: inherit; cursor: pointer; padding: 0 }
@@ -63,7 +68,7 @@ nav a[aria-current]::after {
 .languages { color: #c5d1e5; font-size: .91rem; font-weight: 750 }
 .languages svg { margin-right: 4px }
 .languages button { min-width: 35px; min-height: 42px }
-.languages span { color: #667692; font-weight: 400 }
+.languages button[aria-pressed=true] { background: #192740; border-radius: 6px }
 .menu { display: none }
 footer { border-top: 1px solid var(--line); font-size: .88rem; padding-block: 12px }
 footer .bar { gap: 12px 32px }
@@ -231,19 +236,18 @@ details[open] summary::after { content: "−" }
 details[open] summary, summary:hover { color: var(--yellow) }
 details p { padding-bottom: 20px; max-width: 76ch }
 
-@media (max-width: 1180px) {
-  .wrap { width: 92% }
+@media (max-width: 1340px) {
+  .wrap { width: min(1184px, 92%) }
   .bar { gap: 12px }
   nav { gap: 18px }
   nav a { font-size: .9rem }
   .brand { font-size: 1.65rem; gap: 6px }
-  .hero-copy { width: 47% }
-  .hero-copy h1 { width: min(94%, 370px) }
-  .requirements .wrap { gap: 12px }
-  .requirements p { max-width: 75% }
-  .requirements a { flex: none }
 }
-@media (max-width: 1000px) {
+@media (max-width: 1180px) {
+  .wrap { width: 92% }
+  .hero-copy { width: 47% }
+  .requirements .wrap { gap: 12px }
+  .requirements a { flex: none }
   .masthead .bar { flex-wrap: wrap; min-height: 66px }
   .menu:not([hidden]) { display: grid; place-items: center; width: 40px; height: 44px }
   .languages { margin-left: auto }
@@ -314,6 +318,10 @@ details p { padding-bottom: 20px; max-width: 76ch }
   .comparison td:last-child::before { content: "WorldWide"; color: var(--yellow) }
   .comparison tr + tr { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line) }
   footer .bar { font-size: .82rem; gap: 10px 16px }
+}
+@media (max-width: 520px) {
+  .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  .languages button { min-width: clamp(36px, 11vw, 44px) }
 }
 @media (max-width: 450px) {
   .brand { font-size: 1.38rem; line-height: .8 }
